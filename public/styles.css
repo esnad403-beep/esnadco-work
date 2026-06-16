@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --font-primary: 'Cairo', sans-serif;
+  --font-accent: 'Outfit', sans-serif;
+  --color-dark-bg: #070A13;
+  --color-glass-bg: rgba(13, 20, 38, 0.6);
+  --color-glass-border: rgba(255, 255, 255, 0.06);
+  --color-primary-glow: rgba(249, 115, 22, 0.18); /* Esnadco Orange Glow */
+  --color-secondary-glow: rgba(99, 102, 241, 0.12); /* Indigo glow */
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--color-dark-bg);
+  color: #F8FAFC;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Elegant Tech Mesh Grid Background with subtle radial fade */
+.grid-mesh {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.01) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.01) 1px, transparent 1px);
+  background-size: 60px 60px;
+  background-position: center center;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+/* Dynamic Glowing Orbs with slow float animations */
+.glow-orb-1 {
+  position: fixed;
+  width: 700px;
+  height: 700px;
+  top: -200px;
+  right: -100px;
+  background: radial-gradient(circle, var(--color-primary-glow) 0%, transparent 70%);
+  z-index: -1;
+  border-radius: 50%;
+  filter: blur(90px);
+  animation: orbFloat 22s infinite alternate ease-in-out;
+}
+
+.glow-orb-2 {
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  bottom: -150px;
+  left: -150px;
+  background: radial-gradient(circle, var(--color-secondary-glow) 0%, transparent 70%);
+  z-index: -1;
+  border-radius: 50%;
+  filter: blur(90px);
+  animation: orbFloat 18s infinite alternate-reverse ease-in-out;
+}
+
+@keyframes orbFloat {
+  0% {
+    transform: translate(0, 0) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translate(60px, -40px) scale(1.08) rotate(90deg);
+  }
+  100% {
+    transform: translate(-30px, 50px) scale(0.95) rotate(180deg);
+  }
+}
+
+/* Floating Card Animation */
+.float-animation {
+  animation: floatCard 6s infinite ease-in-out;
+}
+
+@keyframes floatCard {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Premium Glassmorphic Card styles with glowing gradient outlines */
+.glass-panel {
+  background: var(--color-glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--color-glass-border);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+}
+
+/* Custom Interactive Card Borders on Hover */
+.glass-panel-hover {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-hover:hover {
+  transform: translateY(-6px);
+  border-color: rgba(249, 115, 22, 0.35);
+  box-shadow: 
+    0 30px 70px rgba(0, 0, 0, 0.55), 
+    0 0 20px rgba(249, 115, 22, 0.06);
+}
+
+/* Modern Input Styling with glow shadows and left-align overrides */
+.form-input {
+  background: rgba(13, 20, 38, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #F1F5F9;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #f97316;
+  box-shadow: 
+    0 0 0 4px rgba(249, 115, 22, 0.12),
+    0 10px 20px -5px rgba(249, 115, 22, 0.08);
+  background: rgba(13, 20, 38, 0.9);
+}
+
+.form-input::placeholder {
+  color: #475569;
+}
+
+/* Shimmer Button Effect with Pulsing Border */
+.shimmer-btn {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.shimmer-btn::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -60%;
+  width: 30%;
+  height: 200%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.25),
+    transparent
+  );
+  transform: rotate(30deg);
+  transition: none;
+}
+
+.shimmer-btn:hover::after {
+  left: 120%;
+  transition: all 0.8s ease;
+}
+
+/* Custom Checkbox Design */
+.custom-checkbox {
+  appearance: none;
+  background-color: rgba(13, 20, 38, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 11px;
+  border-radius: 6px;
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.custom-checkbox:checked {
+  background-color: #f97316;
+  border-color: #f97316;
+  box-shadow: 0 0 10px rgba(249, 115, 22, 0.3);
+}
+
+.custom-checkbox:checked::after {
+  content: '\2713';
+  font-size: 14px;
+  color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.custom-checkbox:hover {
+  border-color: rgba(249, 115, 22, 0.5);
+  box-shadow: 0 0 8px rgba(249, 115, 22, 0.15);
+}
+
+/* CV Upload Area Glow on Drag */
+.drag-over {
+  border-color: #f97316;
+  background-color: rgba(249, 115, 22, 0.04);
+  box-shadow: 0 0 25px rgba(249, 115, 22, 0.15);
+}
+
+/* Dynamic Toast Notification */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 100;
+  transform: translateY(150%);
+  opacity: 0;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.toast.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Creative Logo Glow Border Container */
+.logo-container {
+  position: relative;
+  background: linear-gradient(135deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.01) 100%);
+  border: 1px solid rgba(255,255,255,0.07);
+  box-shadow: 
+    inset 0 1px 1px rgba(255, 255, 255, 0.1),
+    0 10px 20px rgba(0, 0, 0, 0.2);
+  transition: all 0.4s ease;
+}
+
+.logo-container:hover {
+  border-color: rgba(249, 115, 22, 0.25);
+  box-shadow: 
+    inset 0 1px 2px rgba(255, 255, 255, 0.15),
+    0 0 15px rgba(249, 115, 22, 0.15),
+    0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-dark-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #151d2f;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1e293b;
+}

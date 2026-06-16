@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إسنادكو للحلول الهندسية - بوابة انضمام الكفاءات الهندسية</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#070A13',
+              orange: '#f97316',
+              indigo: '#6366f1',
+              slate: '#0f172a'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Custom Premium CSS -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-brand-dark min-h-screen text-slate-100 antialiased">
+
+  <!-- Interactive Decorative Elements -->
+  <div class="grid-mesh"></div>
+  <div class="glow-orb-1"></div>
+  <div class="glow-orb-2"></div>
+
+  <!-- Header / Navbar -->
+  <header class="sticky top-0 z-50 w-full glass-panel border-b border-white/5 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 h-32 flex items-center justify-between">
+      
+      <!-- Company Branding -->
+      <a href="#" class="flex items-center space-x-3 space-x-reverse group">
+        <!-- Creatively Styled Enlarged Logo -->
+        <div class="logo-container px-3 py-1.5 rounded-xl flex items-center justify-center transition-all duration-300">
+          <img 
+            id="company-logo" 
+            src="logo.png" 
+            alt="شعار إسنادكو للحلول الهندسية" 
+            class="h-24 w-auto object-contain drop-shadow-[0_0_12px_rgba(249,115,22,0.45)] transition-transform duration-300 group-hover:scale-105"
+            onerror="this.style.display='none'; document.getElementById('text-logo').classList.remove('hidden')"
+          />
+        </div>
+        <div id="text-logo" class="hidden flex items-center space-x-2 space-x-reverse">
+          <div class="bg-gradient-to-tr from-brand-orange to-brand-indigo p-2 rounded-lg text-white">
+            <i data-lucide="compass" class="w-6 h-6 animate-pulse"></i>
+          </div>
+          <span class="text-2xl font-bold accent-title tracking-wider bg-gradient-to-r from-orange-500 to-indigo-400 bg-clip-text text-transparent">
+            ESNADCO
+          </span>
+        </div>
+      </a>
+
+      <!-- Quick Action / Scroll to Form -->
+      <div class="flex items-center">
+        <a 
+          href="#apply-form" 
+          class="shimmer-btn bg-gradient-to-r from-brand-orange to-orange-600 hover:from-orange-600 hover:to-brand-orange text-white font-bold text-sm px-6 py-3 rounded-xl shadow-lg shadow-orange-500/25 hover:shadow-orange-500/40 transition-all"
+        >
+          قدّم الآن
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative max-w-7xl mx-auto px-6 pt-20 pb-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-7 space-y-8 text-center lg:text-right">
+      <div class="inline-flex items-center space-x-2 space-x-reverse px-4 py-2 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-orange-400 uppercase tracking-widest">
+        <span class="w-2.5 h-2.5 rounded-full bg-orange-400 animate-ping"></span>
+        <span>بوابه الكفاءات الهندسية</span>
+      </div>
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.25] sm:leading-[1.25] lg:leading-[1.25]">
+        شيد مستقبلك المهني <br>
+        <span class="bg-gradient-to-r from-orange-400 via-amber-400 to-indigo-400 bg-clip-text text-transparent">
+          مع إسنادكو الهندسية
+        </span>
+      </h1>
+      <p class="text-slate-400 text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed">
+        في إسنادكو للحلول الهندسية، نقود المشاريع البنائية ونبتكر التصاميم. انضم الآن إلى فريق متعدد التخصصات يسعى للتميز في التصميات المعمارية والإنشائية والكهروميكانيكية (MEP) وإدارة المشاريع.
+      </p>
+
+      <!-- Stats Grid -->
+      <div class="grid grid-cols-3 gap-6 pt-6 max-w-md mx-auto lg:mx-0">
+        <div class="space-y-1">
+          <div class="text-2xl font-bold text-orange-400">مشاريع رائدة</div>
+          <div class="text-xs text-slate-500 uppercase tracking-wider">حول الجمهورية</div>
+        </div>
+        <div class="space-y-1 border-x border-white/10 px-4">
+          <div class="text-2xl font-bold text-orange-400">بيئة تشاركية</div>
+          <div class="text-xs text-slate-500 uppercase tracking-wider">داعمة للمواهب</div>
+        </div>
+        <div class="space-y-1">
+          <div class="text-2xl font-bold text-orange-400">منطقة الدلتا</div>
+          <div class="text-xs text-slate-500 uppercase tracking-wider">مقر القيادة</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Visual Anchor Card (with Float Animation) -->
+    <div class="lg:col-span-5 relative hidden lg:flex justify-center float-animation">
+      <div class="absolute inset-0 bg-gradient-to-tr from-brand-orange/20 to-brand-indigo/20 blur-3xl opacity-50 z-0"></div>
+      <div class="relative z-10 w-full aspect-square max-w-[400px] border border-white/10 rounded-2xl glass-panel p-8 flex flex-col justify-between overflow-hidden shadow-2xl">
+        <div class="flex justify-between items-start">
+          <div class="w-12 h-12 rounded-xl bg-orange-500/10 border border-orange-500/20 flex items-center justify-center text-orange-400">
+            <i data-lucide="layers" class="w-6 h-6"></i>
+          </div>
+          <div class="text-xs text-orange-400/70 font-mono tracking-wider">ESNADCO DESIGN LAB</div>
+        </div>
+        
+        <div class="space-y-4 text-right">
+          <h3 class="text-xl font-bold text-white leading-snug">تصميم · بناء · إدارة</h3>
+          <p class="text-slate-400 text-sm">
+            نعطي الأولوية للكوادر الهندسية المقيمة في منطقة الدلتا (الدقهلية، الغربية، الشرقية، ودمياط)، مع تمكينهم بأحدث الأدوات البرمجية.
+          </p>
+        </div>
+
+        <div class="pt-6 border-t border-white/5 flex items-center justify-between text-xs text-slate-500">
+          <span>بوابة الدلتا الهندسية</span>
+          <span class="flex items-center space-x-1 space-x-reverse"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> <span>استلام الملفات جارٍ الآن</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Form Section -->
+  <main id="apply-form" class="max-w-4xl mx-auto px-6 py-12">
+    <!-- Main Form Panel with Progress Beam -->
+    <div class="glass-panel rounded-3xl relative overflow-hidden shadow-2xl">
+      
+      <!-- Interactive Form Progress Indicator Beam -->
+      <div class="absolute top-0 left-0 right-0 h-1.5 bg-white/5">
+        <div id="form-progress-bar" class="h-full bg-gradient-to-r from-orange-500 to-amber-500 w-0 transition-all duration-500 ease-out shadow-[0_0_8px_rgba(249,115,22,0.5)]"></div>
+      </div>
+
+      <div class="p-8 sm:p-12">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-orange-500/5 rounded-full blur-3xl -z-10"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-indigo-500/5 rounded-full blur-3xl -z-10"></div>
+
+        <div class="text-center max-w-xl mx-auto mb-12">
+          <!-- Dynamic Progress Badge -->
+          <div class="inline-block px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs text-orange-400/90 font-medium mb-3">
+            نسبة اكتمال البيانات: <span id="progress-percent" class="font-bold">0%</span>
+          </div>
+          <h2 class="text-3xl font-bold tracking-tight text-white mb-3">نموذج الانضمام إلى فريق العمل</h2>
+          <p class="text-slate-400 text-sm">
+            يرجى ملء كافة الحقول بعناية. تتم تصفية الطلبات تلقائياً مع إعطاء أولوية التعيين للمهندسين المقيمين بمحافظتي الدقهلية والغربية.
+          </p>
+        </div>
+
+        <!-- Application Form -->
+        <form id="recruitment-form" class="space-y-8 text-right">
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Full Name -->
+            <div class="space-y-2">
+              <label for="name" class="block text-sm font-semibold text-slate-300">الاسم الكامل <span class="text-rose-500">*</span></label>
+              <div class="relative group">
+                <span class="absolute inset-y-0 right-0 pr-3 flex items-center text-slate-500 group-focus-within:text-brand-orange transition-colors">
+                  <i data-lucide="user" class="w-4 h-4"></i>
+                </span>
+                <input 
+                  type="text" 
+                  id="name" 
+                  name="name" 
+                  required 
+                  placeholder="الاسم ثلاثي أو رباعي باللغة العربية" 
+                  class="form-input w-full pr-10 pl-4 py-3.5 rounded-xl text-sm"
+                >
+              </div>
+              <p id="name-error" class="hidden text-xs text-rose-500 mt-1"></p>
+            </div>
+
+            <!-- Governorate -->
+            <div class="space-y-2">
+              <label for="governorate" class="block text-sm font-semibold text-slate-300">محافظة الإقامة الحالية <span class="text-rose-500">*</span></label>
+              <div class="relative group">
+                <span class="absolute inset-y-0 right-0 pr-3 flex items-center text-slate-500 group-focus-within:text-brand-orange transition-colors pointer-events-none">
+                  <i data-lucide="map-pin" class="w-4 h-4"></i>
+                </span>
+                <select 
+                  id="governorate" 
+                  name="governorate" 
+                  required 
+                  class="form-input w-full pr-10 pl-10 py-3.5 rounded-xl text-sm appearance-none cursor-pointer"
+                >
+                  <option value="" disabled selected hidden>اختر محافظة السكن الحالية</option>
+                  <option value="Dakahlia">الدقهلية (الأولوية الأولى)</option>
+                  <option value="Gharbia">الغربية (الأولوية الثانية)</option>
+                  <option value="Damietta">دمياط</option>
+                  <option value="Sharkia">الشرقية</option>
+                  <option value="Other">محافظات أخرى</option>
+                </select>
+                <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-500">
+                  <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                </span>
+              </div>
+              <p id="governorate-error" class="hidden text-xs text-rose-500 mt-1"></p>
+            </div>
+
+            <!-- Specialization (UPDATED OPTIONS) -->
+            <div class="space-y-2">
+              <label for="specialization" class="block text-sm font-semibold text-slate-300">التخصص الهندسي <span class="text-rose-500">*</span></label>
+              <div class="relative group">
+                <span class="absolute inset-y-0 right-0 pr-3 flex items-center text-slate-500 group-focus-within:text-brand-orange transition-colors pointer-events-none">
+                  <i data-lucide="briefcase" class="w-4 h-4"></i>
+                </span>
+                <select 
+                  id="specialization" 
+                  name="specialization" 
+                  required 
+                  class="form-input w-full pr-10 pl-10 py-3.5 rounded-xl text-sm appearance-none cursor-pointer"
+                >
+                  <option value="" disabled selected hidden>اختر التخصص الهندسي الرئيسي</option>
+                  <option value="Engineering Manager">مدير المكتب الهندسي (Engineering Manager)</option>
+                  <option value="Project Manager">مدير المشاريع (Project Manager)</option>
+                  <option value="Quality Manager">مدير الجودة (Quality Manager)</option>
+                  <option value="Contracts & Tendering Engineer">مسؤول العقود والمناقصات (Contracts & Tendering Engineer)</option>
+                  <option value="Architect Engineer">مهندس معماري (Architect Engineer)</option>
+                  <option value="Structural Engineer">مهندس إنشائي (Structural Engineer)</option>
+                  <option value="Electrical Engineer">مهندس كهرباء (Electrical Engineer)</option>
+                  <option value="Mechanical Engineer">مهندس ميكانيكا (Mechanical Engineer)</option>
+                  <option value="HVAC & Fire Fighting Engineer">مهندس تكييف وحريق (HVAC & Fire Fighting Engineer)</option>
+                  <option value="Plumbing Engineer">مهندس صحي (Plumbing Engineer)</option>
+                  <option value="Landscape Engineer">مهندس تنسيق مواقع ولاندسكيب (Landscape Engineer)</option>
+                  <option value="Infrastructure & Roads Engineer">مهندس طرق وبنية تحتية (Infrastructure & Roads Engineer)</option>
+                  <option value="Planning Engineer">مهندس تخطيط (Planning Engineer)</option>
+                  <option value="Quantity Surveyor">مهندس حصر كميات (Quantity Surveyor)</option>
+                  <option value="BIM Engineer">مهندس BIM (BIM Engineer)</option>
+                  <option value="Interior Designer">مهندس تصميم داخلي (Interior Designer)</option>
+                </select>
+                <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-500">
+                  <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                </span>
+              </div>
+              <p id="specialization-error" class="hidden text-xs text-rose-500 mt-1"></p>
+            </div>
+
+            <!-- Years of Experience -->
+            <div class="space-y-2">
+              <label for="experience" class="block text-sm font-semibold text-slate-300">سنوات الخبرة العملية <span class="text-rose-500">*</span></label>
+              <div class="relative group">
+                <span class="absolute inset-y-0 right-0 pr-3 flex items-center text-slate-500 group-focus-within:text-brand-orange transition-colors pointer-events-none">
+                  <i data-lucide="calendar" class="w-4 h-4"></i>
+                </span>
+                <select 
+                  id="experience" 
+                  name="experience" 
+                  required 
+                  class="form-input w-full pr-10 pl-10 py-3.5 rounded-xl text-sm appearance-none cursor-pointer"
+                >
+                  <option value="" disabled selected hidden>اختر مستوى الخبرة</option>
+                  <option value="Fresh Graduate">حديث التخرج (Fresh Graduate)</option>
+                  <option value="1-3 Years">من سنة إلى 3 سنوات</option>
+                  <option value="3-5 Years">من 3 إلى 5 سنوات</option>
+                  <option value="5+ Years">أكثر من 5 سنوات (خبرة 5+)</option>
+                </select>
+                <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-500">
+                  <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                </span>
+              </div>
+              <p id="experience-error" class="hidden text-xs text-rose-500 mt-1"></p>
+            </div>
+
+            <!-- Expected Salary -->
+            <div class="space-y-2 md:col-span-2">
+              <label for="salary" class="block text-sm font-semibold text-slate-300">الراتب المتوقع (جنيه مصري / شهرياً)</label>
+              <div class="relative group">
+                <span class="absolute inset-y-0 right-0 pr-3 flex items-center text-slate-500 pointer-events-none">
+                  <i data-lucide="banknote" class="w-4 h-4"></i>
+                </span>
+                <input 
+                  type="number" 
+                  id="salary" 
+                  name="salary" 
+                  min="0"
+                  placeholder="مثال: 18000" 
+                  class="form-input w-full pr-10 pl-4 py-3.5 rounded-xl text-sm"
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Design Software Skills Checkboxes -->
+          <div class="space-y-3">
+            <label class="block text-sm font-semibold text-slate-300">المهارات الهندسية والبرمجيات التي تجيدها</label>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+              
+              <label class="flex items-center space-x-3 space-x-reverse bg-white/5 border border-white/5 hover:border-orange-500/20 hover:bg-white/10 px-4 py-3.5 rounded-xl cursor-pointer transition-all duration-200">
+                <input type="checkbox" name="skills" value="AutoCAD" class="custom-checkbox h-5 w-5">
+                <span class="text-sm text-slate-300 font-medium select-none">AutoCAD (أوتوكاد)</span>
+              </label>
+
+              <label class="flex items-center space-x-3 space-x-reverse bg-white/5 border border-white/5 hover:border-orange-500/20 hover:bg-white/10 px-4 py-3.5 rounded-xl cursor-pointer transition-all duration-200">
+                <input type="checkbox" name="skills" value="Revit" class="custom-checkbox h-5 w-5">
+                <span class="text-sm text-slate-300 font-medium select-none">Revit (ريفيت)</span>
+              </label>
+
+              <label class="flex items-center space-x-3 space-x-reverse bg-white/5 border border-white/5 hover:border-orange-500/20 hover:bg-white/10 px-4 py-3.5 rounded-xl cursor-pointer transition-all duration-200">
+                <input type="checkbox" name="skills" value="3ds Max" class="custom-checkbox h-5 w-5">
+                <span class="text-sm text-slate-300 font-medium select-none">3ds Max (ثري دي ماكس)</span>
+              </label>
+
+              <label class="flex items-center space-x-3 space-x-reverse bg-white/5 border border-white/5 hover:border-orange-500/20 hover:bg-white/10 px-4 py-3.5 rounded-xl cursor-pointer transition-all duration-200">
+                <input type="checkbox" name="skills" value="SketchUp" class="custom-checkbox h-5 w-5">
+                <span class="text-sm text-slate-300 font-medium select-none">SketchUp (سكتش أب)</span>
+              </label>
+
+              <label class="flex items-center space-x-3 space-x-reverse bg-white/5 border border-white/5 hover:border-orange-500/20 hover:bg-white/10 px-4 py-3.5 rounded-xl cursor-pointer transition-all duration-200">
+                <input type="checkbox" name="skills" value="Lumion" class="custom-checkbox h-5 w-5">
+                <span class="text-sm text-slate-300 font-medium select-none">Lumion (لوميون)</span>
+              </label>
+
+              <label class="flex items-center space-x-3 space-x-reverse bg-white/5 border border-white/5 hover:border-orange-500/20 hover:bg-white/10 px-4 py-3.5 rounded-xl cursor-pointer transition-all duration-200">
+                <input type="checkbox" name="skills" value="Photoshop" class="custom-checkbox h-5 w-5">
+                <span class="text-sm text-slate-300 font-medium select-none">Photoshop (فوتوشوب)</span>
+              </label>
+
+            </div>
+          </div>
+
+          <!-- CV Upload Button -->
+          <div class="space-y-2">
+            <label class="block text-sm font-semibold text-slate-300">تحميل ملف السيرة الذاتية <span class="text-rose-500">*</span></label>
+            
+            <div 
+              id="drop-zone" 
+              class="border-2 border-dashed border-white/10 hover:border-brand-orange/40 bg-white/5 hover:bg-white/10 rounded-2xl p-8 flex flex-col items-center justify-center text-center cursor-pointer transition-all duration-300 relative group"
+            >
+              <input 
+                type="file" 
+                id="cv" 
+                name="cv" 
+                required 
+                accept=".pdf,.doc,.docx" 
+                class="absolute inset-0 opacity-0 cursor-pointer z-10"
+              >
+              <div class="w-12 h-12 rounded-xl bg-orange-500/10 flex items-center justify-center text-orange-400 mb-4 transition-transform duration-300 group-hover:scale-110">
+                <i data-lucide="cloud-upload" class="w-6 h-6"></i>
+              </div>
+              
+              <p id="file-helper-text" class="text-slate-300 font-medium mb-1">
+                اسحب وأفلت ملف سيرتك الذاتية هنا، أو <span class="text-brand-orange group-hover:underline">تصفح ملفاتك</span>
+              </p>
+              <p class="text-xs text-slate-500">الملفات المدعومة: PDF, DOC, DOCX حتى حجم 10 ميجابايت كحد أقصى</p>
+
+              <div id="file-info" class="hidden mt-4 bg-orange-500/10 border border-orange-500/20 px-4 py-2 rounded-xl flex items-center space-x-2 space-x-reverse text-orange-300 text-sm">
+                <i data-lucide="file-text" class="w-4 h-4"></i>
+                <span id="selected-file-name" class="font-medium truncate max-w-xs">filename.pdf</span>
+                <button type="button" id="remove-file-btn" class="text-orange-400 hover:text-white pr-2 focus:outline-none">
+                  <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+            <p id="cv-error" class="hidden text-xs text-rose-500 mt-1"></p>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="pt-4">
+            <button 
+              type="submit" 
+              id="submit-btn"
+              class="shimmer-btn w-full bg-gradient-to-r from-brand-orange to-orange-500 hover:from-orange-500 hover:to-brand-orange text-white font-bold text-base py-4 rounded-xl shadow-xl shadow-orange-500/25 hover:shadow-orange-500/40 flex items-center justify-center space-x-2 space-x-reverse transition-all"
+            >
+              <span id="btn-text">إرسال طلب الانضمام</span>
+              <div id="btn-spinner" class="hidden w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
+            </button>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- Inquiry Section (WhatsApp) -->
+  <section class="max-w-4xl mx-auto px-6 py-6 text-center">
+    <div class="glass-panel rounded-2xl p-6 border border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-right">
+        <h4 class="font-bold text-white text-base">لديك استفسار بخصوص التقديم؟</h4>
+        <p class="text-slate-400 text-xs mt-1">تواصل مع قسم الموارد البشرية مباشرة للاستفسارات عن التوظيف</p>
+      </div>
+      <a 
+        href="https://wa.me/201055667700" 
+        target="_blank" 
+        class="flex items-center space-x-2 space-x-reverse bg-emerald-600/10 hover:bg-emerald-600/20 text-emerald-400 border border-emerald-500/20 px-5 py-2.5 rounded-xl font-bold text-sm transition-all duration-200"
+      >
+        <i data-lucide="message-circle" class="w-5 h-5"></i>
+        <span>استفسر عبر واتساب</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Details / Feature Section -->
+  <section class="max-w-7xl mx-auto px-6 py-12 border-t border-white/5 mt-8">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-right">
+      <div class="flex items-start space-x-4 space-x-reverse">
+        <div class="p-3 bg-orange-500/10 rounded-xl text-orange-400">
+          <i data-lucide="building" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-1">التصميم المعماري والديكور</h4>
+          <p class="text-sm text-slate-400 leading-relaxed">نصنع فراغات عملية وحلولاً معمارية فاخرة ومبتكرة تلائم الهوية المحلية والإقليمية.</p>
+        </div>
+      </div>
+      
+      <div class="flex items-start space-x-4 space-x-reverse">
+        <div class="p-3 bg-orange-500/10 rounded-xl text-orange-400">
+          <i data-lucide="network" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-1">الهندسة الإنشائية والكهروميكانيك</h4>
+          <p class="text-sm text-slate-400 leading-relaxed">تحليلات إنشائية متكاملة وأنظمة كهروميكانيكية متطورة ومطابقة للمواصفات والأكواد الهندسية القياسية.</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-4 space-x-reverse">
+        <div class="p-3 bg-orange-500/10 rounded-xl text-orange-400">
+          <i data-lucide="check-circle" class="w-6 h-6"></i>
+        </div>
+        <div>
+          <h4 class="font-bold text-white mb-1">ضبط وضمان الجودة</h4>
+          <p class="text-sm text-slate-400 leading-relaxed">الالتزام التام بمعايير السلامة والتنفيذ الهندسي الدقيق والرسومات التفصيلية الجاهزة للتنفيذ.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-brand-dark/80 border-t border-white/5 py-12 mt-8">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+      
+      <div class="flex items-center space-x-2 space-x-reverse">
+        <img src="logo.png" alt="شعار إسنادكو" class="h-16 w-auto object-contain drop-shadow-[0_0_6px_rgba(249,115,22,0.35)]" onerror="this.style.display='none'; document.getElementById('footer-text-logo').classList.remove('hidden')">
+        <span id="footer-text-logo" class="hidden font-bold accent-title tracking-wider text-slate-200">
+          إسنادكو للحلول الهندسية
+        </span>
+      </div>
+
+      <p class="text-sm text-slate-500">
+        &copy; 2026 إسنادكو للحلول الهندسية. جميع الحقوق محفوظة.
+      </p>
+
+      <div class="flex space-x-4 space-x-reverse">
+        <a href="https://wa.me/201055667700" target="_blank" class="text-slate-400 hover:text-brand-orange transition-colors">
+          <i data-lucide="message-circle" class="w-5 h-5"></i>
+        </a>
+        <a href="mailto:info@esnadco.com" class="text-slate-400 hover:text-brand-orange transition-colors">
+          <i data-lucide="mail" class="w-5 h-5"></i>
+        </a>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Floating Toast Notification -->
+  <div id="toast" class="toast glass-panel p-4 rounded-2xl flex items-center space-x-3 space-x-reverse max-w-sm shadow-2xl border-r-4">
+    <div id="toast-icon-container" class="w-10 h-10 rounded-xl flex items-center justify-center">
+      <i id="toast-icon" class="w-5 h-5"></i>
+    </div>
+    <div class="text-right">
+      <h5 id="toast-title" class="font-bold text-white text-sm">عملية ناجحة</h5>
+      <p id="toast-message" class="text-slate-400 text-xs mt-0.5">تفاصيل الإشعار هنا</p>
+    </div>
+  </div>
+
+  <!-- Frontend Logic -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Initialize Lucide Icons
+      lucide.createIcons();
+
+      const form = document.getElementById('recruitment-form');
+      const cvInput = document.getElementById('cv');
+      const dropZone = document.getElementById('drop-zone');
+      const fileHelperText = document.getElementById('file-helper-text');
+      const fileInfo = document.getElementById('file-info');
+      const selectedFileName = document.getElementById('selected-file-name');
+      const removeFileBtn = document.getElementById('remove-file-btn');
+      const submitBtn = document.getElementById('submit-btn');
+      const btnText = document.getElementById('btn-text');
+      const btnSpinner = document.getElementById('btn-spinner');
+
+      // Progress elements
+      const progressBar = document.getElementById('form-progress-bar');
+      const progressPercent = document.getElementById('progress-percent');
+
+      // Toast elements
+      const toast = document.getElementById('toast');
+      const toastTitle = document.getElementById('toast-title');
+      const toastMessage = document.getElementById('toast-message');
+      const toastIcon = document.getElementById('toast-icon');
+      const toastIconContainer = document.getElementById('toast-icon-container');
+
+      // Interactive Form Progress Tracker
+      const formFields = [
+        { id: 'name', type: 'text' },
+        { id: 'governorate', type: 'select' },
+        { id: 'specialization', type: 'select' },
+        { id: 'experience', type: 'select' },
+        { id: 'cv', type: 'file' }
+      ];
+
+      function updateFormProgress() {
+        let completed = 0;
+        
+        formFields.forEach(field => {
+          if (field.type === 'text') {
+            const el = document.getElementById(field.id);
+            if (el && el.value.trim().length > 0) completed++;
+          } else if (field.type === 'select') {
+            const el = document.getElementById(field.id);
+            if (el && el.value !== "") completed++;
+          } else if (field.type === 'file') {
+            const el = document.getElementById(field.id);
+            if (el && el.files.length > 0) completed++;
+          }
+        });
+
+        const percentage = Math.round((completed / formFields.length) * 100);
+        progressBar.style.width = `${percentage}%`;
+        progressPercent.textContent = `${percentage}%`;
+      }
+
+      // Add listeners for progress tracking
+      document.getElementById('name').addEventListener('input', updateFormProgress);
+      document.getElementById('governorate').addEventListener('change', updateFormProgress);
+      document.getElementById('specialization').addEventListener('change', updateFormProgress);
+      document.getElementById('experience').addEventListener('change', updateFormProgress);
+      cvInput.addEventListener('change', updateFormProgress);
+
+      // Drag & Drop handlers
+      ['dragenter', 'dragover'].forEach(eventName => {
+        dropZone.addEventListener(eventName, (e) => {
+          e.preventDefault();
+          dropZone.classList.add('drag-over');
+        }, false);
+      });
+
+      ['dragleave', 'drop'].forEach(eventName => {
+        dropZone.addEventListener(eventName, (e) => {
+          e.preventDefault();
+          dropZone.classList.remove('drag-over');
+        }, false);
+      });
+
+      dropZone.addEventListener('drop', (e) => {
+        const dt = e.dataTransfer;
+        const files = dt.files;
+        if (files.length) {
+          cvInput.files = files;
+          handleFileSelection(files[0]);
+        }
+      });
+
+      cvInput.addEventListener('change', (e) => {
+        if (cvInput.files.length) {
+          handleFileSelection(cvInput.files[0]);
+        }
+      });
+
+      function handleFileSelection(file) {
+        // Validate file extension
+        const allowedExtensions = ['.pdf', '.doc', '.docx'];
+        const ext = file.name.substring(file.name.lastIndexOf('.')).toLowerCase();
+        
+        if (!allowedExtensions.includes(ext)) {
+          showToast('امتداد غير صالح', 'صيغ الملفات المسموح بها هي PDF أو DOC أو DOCX فقط.', 'error');
+          clearFileSelection();
+          return;
+        }
+
+        // Validate size (10MB)
+        if (file.size > 10 * 1024 * 1024) {
+          showToast('حجم الملف كبير جداً', 'الحد الأقصى لحجم السيرة الذاتية هو 10 ميجابايت.', 'error');
+          clearFileSelection();
+          return;
+        }
+
+        selectedFileName.textContent = file.name;
+        fileHelperText.classList.add('hidden');
+        fileInfo.classList.remove('hidden');
+        document.getElementById('cv-error').classList.add('hidden');
+        updateFormProgress();
+      }
+
+      function clearFileSelection() {
+        cvInput.value = '';
+        fileHelperText.classList.remove('hidden');
+        fileInfo.classList.add('hidden');
+        updateFormProgress();
+      }
+
+      removeFileBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        clearFileSelection();
+      });
+
+      // Show Toast Helper
+      let toastTimeout;
+      function showToast(title, msg, type = 'success') {
+        toastTitle.textContent = title;
+        toastMessage.textContent = msg;
+
+        // Reset classes
+        toast.className = 'toast glass-panel p-4 rounded-2xl flex items-center space-x-3 space-x-reverse max-w-sm shadow-2xl border-r-4';
+        toastIconContainer.className = 'w-10 h-10 rounded-xl flex items-center justify-center';
+
+        if (type === 'success') {
+          toast.classList.add('border-emerald-500');
+          toastIconContainer.classList.add('bg-emerald-500/10', 'text-emerald-400');
+          toastIcon.setAttribute('data-lucide', 'check-circle-2');
+        } else {
+          toast.classList.add('border-rose-500');
+          toastIconContainer.classList.add('bg-rose-500/10', 'text-rose-400');
+          toastIcon.setAttribute('data-lucide', 'alert-circle');
+        }
+
+        lucide.createIcons();
+
+        // Trigger show
+        toast.classList.add('show');
+
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          toast.classList.remove('show');
+        }, 5000);
+      }
+
+      // Client Side Validation
+      function validateForm() {
+        let isValid = true;
+        const name = document.getElementById('name');
+        const governorate = document.getElementById('governorate');
+        const specialization = document.getElementById('specialization');
+        const experience = document.getElementById('experience');
+
+        // Reset errors
+        document.querySelectorAll('p[id$="-error"]').forEach(el => el.classList.add('hidden'));
+
+        if (!name.value.trim()) {
+          showError('name', 'الاسم الكامل حقل مطلوب.');
+          isValid = false;
+        }
+        if (!governorate.value) {
+          showError('governorate', 'يرجى اختيار محافظة الإقامة الحالية.');
+          isValid = false;
+        }
+        if (!specialization.value) {
+          showError('specialization', 'يرجى اختيار التخصص الهندسي الرئيسي.');
+          isValid = false;
+        }
+        if (!experience.value) {
+          showError('experience', 'يرجى تحديد سنوات الخبرة العملية.');
+          isValid = false;
+        }
+        if (!cvInput.files.length) {
+          showError('cv', 'تحميل السيرة الذاتية حقل إلزامي.');
+          isValid = false;
+        }
+
+        return isValid;
+      }
+
+      function showError(fieldId, message) {
+        const errorEl = document.getElementById(`${fieldId}-error`);
+        if (errorEl) {
+          errorEl.textContent = message;
+          errorEl.classList.remove('hidden');
+        }
+      }
+
+      // Form submission
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        if (!validateForm()) {
+          showToast('خطأ في البيانات', 'يرجى تصحيح الحقول المميزة باللون الأحمر.', 'error');
+          return;
+        }
+
+        // Set Loading State
+        submitBtn.disabled = true;
+        btnText.textContent = 'جاري إرسال طلبك...';
+        btnSpinner.classList.remove('hidden');
+
+        const formData = new FormData();
+        formData.append('name', document.getElementById('name').value);
+        formData.append('governorate', document.getElementById('governorate').value);
+        formData.append('specialization', document.getElementById('specialization').value);
+        formData.append('experience', document.getElementById('experience').value);
+        formData.append('salary', document.getElementById('salary').value || 'غير محدد');
+        
+        // Pass a default value for portfolio to satisfy backend validation without code changes
+        formData.append('portfolio', 'Not Provided / N/A');
+        
+        formData.append('cv', cvInput.files[0]);
+
+        // Extract and format checkboxes
+        const skillsCheckboxes = document.querySelectorAll('input[name="skills"]:checked');
+        const skills = Array.from(skillsCheckboxes).map(cb => cb.value).join(', ');
+        formData.append('skills', skills || 'لم يحدد');
+
+        try {
+          const response = await fetch('/api/apply', {
+            method: 'POST',
+            body: formData
+          });
+
+          const result = await response.json();
+
+          if (response.ok && result.success) {
+            showToast('تم التقديم بنجاح!', 'تم تسجيل طلبك بنجاح في قاعدة بيانات إسنادكو.', 'success');
+            form.reset();
+            clearFileSelection();
+            updateFormProgress();
+          } else {
+            showToast('فشل إرسال الطلب', result.error || 'حدث خطأ أثناء إرسال طلبك.', 'error');
+          }
+        } catch (error) {
+          console.error('Submission error:', error);
+          showToast('خطأ في الاتصال', 'تعذر الوصول إلى الخادم. يرجى التحقق من اتصالك والمحاولة مجدداً.', 'error');
+        } finally {
+          // Reset Loading State
+          submitBtn.disabled = false;
+          btnText.textContent = 'إرسال طلب الانضمام';
+          btnSpinner.classList.add('hidden');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
